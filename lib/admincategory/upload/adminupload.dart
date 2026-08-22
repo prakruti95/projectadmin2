@@ -9,7 +9,8 @@ import '../../constants.dart';
 
 String _myCategory="";
 
-class Upload extends StatefulWidget {
+class Upload extends StatefulWidget
+{
   const Upload({super.key});
 
   @override
